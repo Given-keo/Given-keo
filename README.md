@@ -7,9 +7,6 @@
 ---
 
 ## 🚀 About Me
-
-💻 I am a **Front-End Web Developer (Freelancer)** working collaboratively in a team environment.  
-🧵 I also work as a **Computer Embroidery Designer**, blending creativity with technology.  
 🎓 Currently an **IT Student**, continuously learning and building real-world projects.  
 
 ---
